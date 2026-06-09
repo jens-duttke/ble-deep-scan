@@ -1,0 +1,25 @@
+# Output of the scanner (regenerated on every run)
+last-scan.txt
+
+# Chromium / Crashpad debug log dropped into the cwd by some Windows tools
+debug.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
